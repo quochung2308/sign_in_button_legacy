@@ -1,0 +1,13 @@
+name: sign_in_button
+description: Legacy sign-in button widgets compatible with Flutter 2.0.6 / Dart 2.12.
+version: 2.0.0
+environment:
+  sdk: ">=2.12.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  font_awesome_flutter: ^9.0.0-nullsafety.0
+
+flutter:
+  uses-material-design: true
